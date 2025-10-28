@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- Title shown in the popup window tab -->
+    <title>Canvas Game Extension</title>
+
+    <!-- External CSS styles for the popup appearance -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="popup-container">
+      <!-- Left side - Game with Tamagotchi style -->
+      <div class="game-section">
+        <div class="tamagotchi-wrapper">
+          <div class="tamagotchi">
+            <div class="left separation"></div>
+            <div class="name">
+              <span class="initial">C</span>an<span class="m">v</span>as
+              <span class="h">G</span>ame
+            </div>
+            <div class="tamagotchi-inner">
+              <div id="game-container"></div>
+            </div>
+            <div class="right separation"></div>
+            <div class="buttons-container">
+              <div class="left button"></div>
+              <div class="middle button"></div>
+              <div class="right button"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right side - Courses -->
+      <div class="courses-section">
+        <div class="courses-title">Canvas Courses</div>
+        <button id="refresh-btn" class="refresh-button" style="display: none">
+          Refresh
+        </button>
+        <div id="courses-list"></div>
+      </div>
+    </div>
+
+    <!-- Script to initialize the game and display courses -->
+    <script src="popup.js"></script>
+  </body>
+</html>

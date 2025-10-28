@@ -1,0 +1,35 @@
+{
+  "manifest_version": 2,
+  "name": "Canvas Game Extension",
+  "version": "1.0",
+  "description": "Play a Phaser game with Canvas course grades",
+  "icons": {
+    "128": "icon128.png",
+    "48": "icon48.png",
+    "16": "icon16.png"
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon16.png",
+    "default_title": "Canvas Game Extension"
+  },
+  "background": {
+    "scripts": ["eventPage.js"],
+    "persistent": false
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.instructure.com/*"],
+      "js": ["canvasContent.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["tabs", "storage", "https://*.instructure.com/*"],
+  "web_accessible_resources": [
+    "gameInit.js",
+    "game.js",
+    "style.css",
+    "game.png",
+    "assets/*"
+  ]
+}
